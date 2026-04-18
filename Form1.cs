@@ -6,5 +6,10 @@ namespace TOOLKIT_GC_SMART
         {
             InitializeComponent();
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
