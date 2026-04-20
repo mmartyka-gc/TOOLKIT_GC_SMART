@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TOOLKIT_GC_SMART")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e64b427c327500ce41fee60947a4bf0db888e57")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a935d46810f51ad0a7077cda0ada518b3268036b")]
 [assembly: System.Reflection.AssemblyProductAttribute("TOOLKIT_GC_SMART")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TOOLKIT_GC_SMART")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

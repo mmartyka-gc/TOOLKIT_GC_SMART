@@ -16,18 +16,43 @@ namespace TOOLKIT_GC_SMART
 
         private void button1_Click(object sender, EventArgs e)
         {
-            var activeUsers = _userService.GetAllActiveUsers();
-
-            var notifications = activeUsers.Select(user => new NotificationDto
+            try
             {
-                IdUser = user.Id,
-                Date = DateTime.Now,
-                Status = 1,
-                Text = NotifTextArea.Text,
-                Platform = null
-            }).ToList();
+                if (string.IsNullOrWhiteSpace(NotifTextArea.Text))
+                {
+                    MessageBox.Show("Treść powiadomienia nie może być pusta.");
+                    return;
+                }
 
-            _notificationService.CreateNotifications(notifications);
+                if (NotifTextArea.Text.Length > 2000)
+                {
+                    MessageBox.Show("Powiadomienie może miec maksymalnie 2000 znaków");
+                    return;
+                }
+
+                var activeUsers = _userService.GetAllActiveUsers();
+
+                if (activeUsers == null || !activeUsers.Any())
+                {
+                    MessageBox.Show("Nie znaleziono aktywnych użytkowników");
+                    return;
+                }
+
+                var notifications = activeUsers.Select(user => new NotificationDto
+                {
+                    IdUser = user.Id,
+                    Date = DateTime.Now,
+                    Status = 1,
+                    Text = NotifTextArea.Text,
+                    Platform = null
+                }).ToList();
+
+                _notificationService.CreateNotifications(notifications);
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Wystąpił błąd {ex.Message}");
+            }
 
         }
 
