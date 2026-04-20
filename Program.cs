@@ -25,7 +25,8 @@ namespace TOOLKIT_GC_SMART
            
             var mapper = mapperConfig.CreateMapper();
             INotificationService notificationService = new NotificationService(dbContext, mapper);
-            Application.Run(new Form1(notificationService));
+            IUserService userService = new UserService(dbContext, mapper);
+            Application.Run(new Form1(notificationService, userService));
         }
     }
 }

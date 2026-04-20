@@ -1,4 +1,5 @@
 ﻿using AutoMapper;
+using Microsoft.VisualBasic.ApplicationServices;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -14,6 +15,7 @@ namespace TOOLKIT_GC_SMART
             CreateMap<Notification, NotificationDto>();
             CreateMap<NotificationDto, Notification>();
 
+            CreateMap<UserEntity, UserDto>();
         }
     }
 }
