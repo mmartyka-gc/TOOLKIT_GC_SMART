@@ -28,45 +28,71 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button1 = new Button();
+            NotifButton = new Button();
             NotifTextArea = new RichTextBox();
+            label1 = new Label();
+            label2 = new Label();
             SuspendLayout();
             // 
-            // button1
+            // NotifButton
             // 
-            button1.Location = new Point(189, 194);
-            button1.Margin = new Padding(2);
-            button1.Name = "button1";
-            button1.Size = new Size(150, 46);
-            button1.TabIndex = 0;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
-            button1.Click += button1_Click;
+            NotifButton.Location = new Point(270, 323);
+            NotifButton.Name = "NotifButton";
+            NotifButton.Size = new Size(214, 77);
+            NotifButton.TabIndex = 0;
+            NotifButton.Text = "Wyślij Powiadomienie";
+            NotifButton.UseVisualStyleBackColor = true;
+            NotifButton.Click += button1_Click;
             // 
             // NotifTextArea
             // 
-            NotifTextArea.Location = new Point(166, 55);
+            NotifTextArea.Location = new Point(29, 119);
+            NotifTextArea.Margin = new Padding(4, 5, 4, 5);
             NotifTextArea.Name = "NotifTextArea";
-            NotifTextArea.Size = new Size(197, 119);
+            NotifTextArea.Size = new Size(718, 196);
             NotifTextArea.TabIndex = 1;
             NotifTextArea.Text = "";
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 11F);
+            label1.Location = new Point(118, 9);
+            label1.Name = "label1";
+            label1.Size = new Size(546, 30);
+            label1.TabIndex = 2;
+            label1.Text = "Wysyłanie powiadomienia do wszystkich użytkowników";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(279, 89);
+            label2.Name = "label2";
+            label2.Size = new Size(184, 25);
+            label2.TabIndex = 3;
+            label2.Text = "Treść Powiadomienia :";
+            label2.Click += label2_Click;
+            // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(560, 270);
+            ClientSize = new Size(800, 450);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(NotifTextArea);
-            Controls.Add(button1);
-            Margin = new Padding(2);
+            Controls.Add(NotifButton);
             Name = "Form1";
             Text = "Form1";
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
 
-        private Button button1;
+        private Button NotifButton;
         private RichTextBox NotifTextArea;
+        private Label label1;
+        private Label label2;
     }
 }
